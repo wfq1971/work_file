@@ -1,0 +1,2 @@
+CIE@WK-SHEN MINGW64 ~/Desktop/git版本管理 (main)
+$ git log --all --name-status --pretty=format:"# Commit %H%n- Author: %an%n- Date: %ad %n%n### Changes" | sed -E 's/^([AMDCRTU])\t/- \1 /' > README.md
